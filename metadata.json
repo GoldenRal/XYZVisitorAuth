@@ -1,0 +1,7 @@
+{
+  "name": "XYZ Visitor Auth",
+  "description": "Secure QR-based visitor authentication system with OTP verification and location logging.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
